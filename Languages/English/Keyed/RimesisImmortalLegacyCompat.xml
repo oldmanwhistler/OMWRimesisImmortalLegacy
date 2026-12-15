@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+  <RimesisImmortalLegacyPatch_SettingsCategory>Rimesis x Immortal Legacy Patch</RimesisImmortalLegacyPatch_SettingsCategory>
+  <RimesisImmortalLegacyPatch_ScanButton>Scan all pawns for Archotech blessings and grant Immortal Spark</RimesisImmortalLegacyPatch_ScanButton>
+  <RimesisImmortalLegacyPatch_DebugLogging>Enable debug logging</RimesisImmortalLegacyPatch_DebugLogging>
+  <RimesisImmortalLegacyPatch_DebugNoMap>Load a map before running this debug action.</RimesisImmortalLegacyPatch_DebugNoMap>
+  <RimesisImmortalLegacyPatch_DebugMissingBlessings>Rimesis Archotech blessing definitions are unavailable.</RimesisImmortalLegacyPatch_DebugMissingBlessings>
+  <RimesisImmortalLegacyPatch_DebugNoColonist>No humanlike free colonist was found on this map.</RimesisImmortalLegacyPatch_DebugNoColonist>
+  <RimesisImmortalLegacyPatch_DebugNoBrain>Could not install Bright Archotech spirit: {0} has no intact brain.</RimesisImmortalLegacyPatch_DebugNoBrain>
+  <RimesisImmortalLegacyPatch_DebugRaidFailed>The test raid could not be started.</RimesisImmortalLegacyPatch_DebugRaidFailed>
+  <RimesisImmortalLegacyPatch_DebugSuccess>Gave Bright Archotech spirit to {0} and Dark protection to {1} raider(s).</RimesisImmortalLegacyPatch_DebugSuccess>
+  <RimesisImmortalLegacyPatch_MissingSpark>Immortal Legacy's Immortal Spark hediff could not be found. Check that Immortal Legacy is active.</RimesisImmortalLegacyPatch_MissingSpark>
+  <RimesisImmortalLegacyPatch_ScanResult>Granted Immortal Spark to {0} blessed pawn(s).</RimesisImmortalLegacyPatch_ScanResult>
+</LanguageData>

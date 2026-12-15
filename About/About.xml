@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ModMetaData>
+  <name>Rimesis x Immortal Legacy Patch</name>
+  <packageId>oldmanwhistler.RimesisImmortalLegacyPatch</packageId>
+  <author>oldmanwhistler</author>
+  <description>Compatibility patch: Rimesis Dark and Bright Archotech blessings grant Immortal Legacy's Immortal Spark.</description>
+  <supportedVersions>
+    <li>1.7</li>
+  </supportedVersions>
+  <loadAfter>
+    <li>brrainz.harmony</li>
+    <li>Font.Rimesis</li>
+    <li>Sinet.ImmortalSpark</li>
+  </loadAfter>
+</ModMetaData>
